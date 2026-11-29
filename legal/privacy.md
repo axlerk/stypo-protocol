@@ -1,6 +1,6 @@
 # Stypo: Privacy Policy
 
-_Last updated: 28 November 2026_
+_Last updated: 29 November 2026_
 
 Stypo is an iOS app and iMessage extension that hides a short text inside
 an ordinary text message, using invisible characters and, with a password,
@@ -50,7 +50,8 @@ goes to the service named here, never to Stypo:
 - **A link you tap** (the Terms of Use, this Privacy Policy, the website, the
   specification) opens in Safari or in an in-app Safari view.
 - **Pick on Map**, when you attach a place: Stypo first asks, as it does
-  before showing a map. Once you agree, Apple Maps loads the map you look at,
+  before showing a map; "Always show maps" there also covers the maps in
+  secrets you read. Once you agree, Apple Maps loads the map you look at,
   and what you type in its search goes to Apple as you type. Its "My
   location" button shows where you are while the map is open.
 - **Current Location**, when you attach a place: iOS asks your permission the
@@ -59,7 +60,7 @@ goes to the service named here, never to Stypo:
 - **Show map**, when you read a secret that has a place: Stypo asks Apple Maps
   for a picture of about one kilometre around it. Tapping the coordinates in
   the secret asks the same question. Until you agree, nothing is requested,
-  unless you chose "Always show maps" on that question or turned on "Show
+  unless you chose "Always show maps" on either question or turned on "Show
   maps without asking" in Settings. A map link from Apple Maps, Google Maps,
   Yandex Maps or Waze stays plain text; if it carries coordinates it gets the
   same card.

@@ -241,7 +241,8 @@ devices.
   again before it shows. When Messages closes Stypo (another app, the Home
   screen, the lock), the message is gone. Drafts that an older build kept
   are deleted, with their key, the first time Stypo opens after the update.
-- **Clipboard.** "Paste instead of drag" uses Messages' own Copy, which
+- **Clipboard.** Reading by Paste in the ••• menu starts with Messages'
+  own Copy, which
   Stypo does not control: that copy can reach your other devices through
   Universal Clipboard† and stays until something replaces it. Dragging never
   touches the pasteboard.

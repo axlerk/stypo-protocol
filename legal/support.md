@@ -19,9 +19,9 @@ encrypted, and you both need the password.
 5. Add the secret to the message, then send it as usual. Do not edit the
    message after Stypo has added the secret: editing can erase it.
 6. The recipient touches and holds the received message, drags it into the
-   Stypo extension (or taps Copy, then uses the paste button in Stypo), and the
-   secret appears. On iPad, use Copy and the paste button: dragging is not
-   supported there.
+   Stypo extension (or taps Copy, then chooses "Paste a copied message" in
+   Stypo's menu), and the secret appears. On iPad, use Copy and Paste:
+   dragging is not supported there.
 
 For the byte-level format and an independent Python reference decoder, see the
 specification in the public repository,

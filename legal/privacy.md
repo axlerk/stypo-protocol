@@ -77,9 +77,8 @@ the coordinates on this device's pasteboard and sends nothing.
 
 ## Pasteboard
 
-Stypo reads the pasteboard only when you tap the paste button in the
-reveal screen ("Paste instead of drag"). It never reads it in the
-background. iOS may show its own "Allow Paste" prompt. It writes to the
+Stypo reads the pasteboard only when you choose "Paste a copied message"
+in its menu. It never reads it in the background. iOS may show its own "Allow Paste" prompt. It writes to the
 pasteboard only when you tap Copy on a place, and then only on this device,
 not to your other devices.
 

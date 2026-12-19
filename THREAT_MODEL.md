@@ -379,17 +379,17 @@ became free after it.
   developer installs on iOS 27.2 and 26.7.2, the update on iOS 27.2,
   2026-11-02/03; not repeated for Stypo†). So the link between a saved
   password and its chat can break, and the app does not rely on it alone.
-- **Reading tries saved passwords.** A reveal tries the chat's own password
-  first, then up to seven other saved ones; eight tries took 0.75 s on a Mac
-  (2026-11-12), and a phone was not timed†. So a message under any password
-  saved on your phone can be opened in any chat.
-- **Reading never moves a chat to another password.** If another saved
-  password opens a message, the reading screen says so, and in a chat with
-  no password it offers a switch, off by default, to keep that one. Only you
-  change a chat's password. The latest TestFlight build (2026-11-11) is
-  older than this and the bullet above: it makes one automatic try, with the
-  chat's own password, leaves the other saved ones to a menu, and has no
-  switch.
+- **Reading tries the chat's own password only.** A reveal tries the chat's
+  own password, and reads open mode in the same pass; no other saved
+  password is tried by itself. Another one is tried only when you pick it
+  from "Saved passwords" on the reading screen, one decode per pick. So a
+  message under another saved password opens in any chat after that pick.
+- **Reading never moves a chat that has its own password.** If another
+  saved password you picked opens a message, the reading screen says so and
+  the chat keeps its password. In a chat with no password, the picked one
+  becomes the chat's password at once, and a switch under the message,
+  shown on, takes it back. Only a pick does this: the automatic read uses
+  only the chat's own password and changes nothing.
 
 ## 5. Assumptions and what is unverified
 
@@ -456,6 +456,7 @@ subject.
 
 | When | What changed | What it means for old texts |
 |---|---|---|
+| 2026-12-13 | Reading makes one automatic try, with the chat's own password; other saved passwords are tried only when picked, and a pick in a chat with no password binds it, with a switch to undo | The format did not change |
 | 2026-11-24 | One question before any map: the `geo:` link in the text asks like "Show map", and "Pick on Map" asks before its map loads; Copy for the coordinates; no in-app browser; "Open in Maps" (the button only) hops through the app with `stypo://map?ll=` | The format did not change |
 | 2026-11-24 | The secret field has the cover's suggestions and autocorrection | Nothing changes for texts already sent; words typed into a secret from now on may be learned by the keyboard |
 | 2026-11-21 | A place can be attached to the hidden message (`geo:` coordinates in its text); reading shows a place on a card and asks Apple Maps for the map only after "Show map" | The format did not change: a place is text. TestFlight build 6 (2026-11-21) has neither |
